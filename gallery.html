@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gallery - Events by Fay</title>
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-link">
+        <img id="logoImg" src="images/logo2.png" alt="Events by Fay logo" />
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="cta" href="contact.html">Book a Call →</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="page-header-content">
+      <h1>Our Work</h1>
+      <p>Portfolio of Beautifully Executed Celebrations</p>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <section class="gallery-filters">
+    <div class="container filter-buttons">
+      <button class="filter-btn active" data-filter="all">All Events</button>
+      <button class="filter-btn" data-filter="weddings">Weddings</button>
+      <button class="filter-btn" data-filter="corporate">Corporate</button>
+      <button class="filter-btn" data-filter="private">Private Events</button>
+    </div>
+  </section>
+
+  <!-- Instagram Gallery Grid -->
+  <section class="gallery-section">
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Gallery items will be populated here -->
+      <div class="gallery-item" data-category="weddings">
+        <img src="images/ef-img02.png" alt="Wedding event" />
+      </div>
+      <div class="gallery-item" data-category="weddings">
+        <img src="images/ef-img03.png" alt="Wedding event" />
+      </div>
+      <div class="gallery-item" data-category="corporate">
+        <img src="images/ef-img04.png" alt="Corporate event" />
+      </div>
+      <div class="gallery-item" data-category="private">
+        <img src="images/ef-img05.png" alt="Private event" />
+      </div>
+      <div class="gallery-item" data-category="weddings">
+        <img src="images/ef-img06.png" alt="Wedding event" />
+      </div>
+      <div class="gallery-item" data-category="corporate">
+        <img src="images/ef-img07.png" alt="Corporate event" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close">&times;</button>
+      <button class="lightbox-prev">❮</button>
+      <img id="lightboxImg" src="" alt="" />
+      <button class="lightbox-next">❯</button>
+    </div>
+  </div>
+
+  <!-- CTA Section -->
+  <section class="cta-dark">
+    <div class="cta-dark-content">
+      <h2>Love What You See?</h2>
+      <p>Let's create something equally beautiful for your celebration.</p>
+      <a href="contact.html" class="cta-button-large">Let's Talk</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span>. Events by Fay designed by <a href="https://hubrisconsult.com" target="_blank">HCL</a></p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+    <span class="arrow">▲</span>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
